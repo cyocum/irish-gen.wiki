@@ -1,5 +1,3 @@
-# Early Irish Genealogy and RDF for Beginners
-
 This guide will take you step by step through how to take an early
 Irish Geneaolgy that you will find in most collections then turn it
 into a computer, and hopefully human, readable TRiG file.
