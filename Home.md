@@ -1,0 +1,1 @@
+The IrishGen Wiki exists to facilitate documenting the policies, practices, and contributor tutorials of the IrishGen project.  This will help make it clear where decisions are made and what their effect on the data will be.  This will also help beginners get started in contributing to the project in useful ways.
